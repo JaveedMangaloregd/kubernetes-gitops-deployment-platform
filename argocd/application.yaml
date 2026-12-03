@@ -18,5 +18,9 @@ spec:
     namespace: project7
 
   syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+
     syncOptions:
       - CreateNamespace=true
