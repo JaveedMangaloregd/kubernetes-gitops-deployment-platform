@@ -2,7 +2,7 @@ replicaCount: 4
 
 image:
   repository: project7-flask
-  tag: invalid-v999
+  tag: v2
   pullPolicy: IfNotPresent
 
 service:
